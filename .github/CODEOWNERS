@@ -1,0 +1,11 @@
+# 変更すると検査や配布の前提が崩れるファイルの持ち主。
+# 現在は1人で開発しているため必須レビューは設定していない（レビューできる人が増えたら有効にする）。
+
+/.github/           @tra249
+/REVIEW.md          @tra249
+/manifest.config.ts @tra249
+/package.json       @tra249
+/tsconfig.json      @tra249
+/src/shared/        @tra249
+/test/              @tra249
+/PRIVACY.md         @tra249
